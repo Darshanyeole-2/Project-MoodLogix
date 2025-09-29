@@ -1,0 +1,145 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 250px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.navbar-brand {
+  padding: 0 20px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar-brand i {
+  margin-right: 10px;
+  font-size: 1.8rem;
+}
+
+.navbar-links {
+  display: flex;
+  flex-direction: column;
+  padding: 0 10px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-link i {
+  margin-right: 10px;
+  width: 20px;
+  text-align: center;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  border-radius: 8px;
+  margin-top: auto;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.logout-btn i {
+  margin-right: 10px;
+  width: 20px;
+  text-align: center;
+}
+
+/* Responsive Design for Navbar */
+@media (max-width: 768px) {
+  .navbar {
+    width: 70px;
+  }
+  
+  .navbar-brand span, .nav-link span, .logout-btn span {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    top: auto;
+    bottom: 0;
+    height: 60px;
+    width: 100%;
+    flex-direction: row;
+    padding: 0;
+  }
+  
+  .navbar-brand {
+    display: none;
+  }
+  
+  .navbar-links {
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    padding: 0 5px;
+  }
+  
+  .nav-link {
+    flex-direction: column;
+    padding: 8px 5px;
+    font-size: 0.7rem;
+    margin-bottom: 0;
+  }
+  
+  .nav-link i {
+    margin-right: 0;
+    margin-bottom: 3px;
+    font-size: 1.2rem;
+  }
+  
+  .logout-btn {
+    flex-direction: column;
+    padding: 8px 5px;
+    font-size: 0.7rem;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  
+  .logout-btn i {
+    margin-right: 0;
+    margin-bottom: 3px;
+    font-size: 1.2rem;
+  }
+}

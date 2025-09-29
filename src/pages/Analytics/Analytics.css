@@ -1,0 +1,100 @@
+.analytics-page {
+  padding: 20px 0;
+}
+
+.analytics-header {
+  margin-bottom: 30px;
+}
+
+.time-range-selector .form-select {
+  width: auto;
+  min-width: 150px;
+}
+
+.trend-indicator {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border: none;
+}
+
+.trend-emoji {
+  font-size: 2rem;
+}
+
+.mood-distribution {
+  padding: 10px 0;
+}
+
+.mood-distribution-item {
+  padding: 5px 0;
+}
+
+.mood-emoji {
+  font-size: 1.2rem;
+  width: 30px;
+  display: inline-block;
+}
+
+.mood-percentage {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.progress {
+  background-color: #e9ecef;
+  border-radius: 4px;
+}
+
+.progress-bar {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-radius: 4px;
+}
+
+.insights-content {
+  padding: 10px 0;
+}
+
+.insight-item {
+  padding: 10px 15px;
+  background-color: rgba(108, 99, 255, 0.05);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary);
+}
+
+.analytics-loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+
+.analytics-loading p {
+  margin-top: 20px;
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .analytics-page {
+    padding: 15px;
+  }
+  
+  .analytics-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 15px;
+  }
+  
+  .time-range-selector {
+    width: 100%;
+  }
+  
+  .time-range-selector .form-select {
+    width: 100%;
+  }
+  
+  .trend-indicator .card-body {
+    padding: 15px;
+  }
+}

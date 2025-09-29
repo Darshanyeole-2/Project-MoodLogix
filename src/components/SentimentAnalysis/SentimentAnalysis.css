@@ -1,0 +1,42 @@
+.sentiment-analysis {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.sentiment-analysis h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #212529;
+}
+
+.sentiment-result {
+  display: flex;
+  flex-direction: column;
+}
+
+.sentiment-label {
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.sentiment-bar {
+  height: 20px;
+  background-color: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.sentiment-fill {
+  height: 100%;
+  transition: width 0.5s ease;
+}
+
+.sentiment-score {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
